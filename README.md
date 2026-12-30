@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**tunaaliturhal36-design/tunaaliturhal36-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Yuqire.
 
-Here are some ideas to get you started:
+Software Development Intern · Aspiring Independent Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Beyond the code.
+
+Learning through development, exploring new ideas,
+and turning concepts into software.
+
+## Currently building
+
+### Chronicle
+
+`In development`
+
+A visual storytelling and narrative development application.
+
+Currently in local development. Not yet publicly available.
+
+---
+
+*Always a work in progress, never a finished product.*
